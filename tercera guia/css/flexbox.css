@@ -1,0 +1,36 @@
+#imgDesc{
+  display: flex;
+  align-items: flex-start;
+  gap: 0; /* match float layout spacing used in flexible.css */
+  flex-wrap: wrap;
+}
+
+#imgDesc img{
+  width: 62.5%; 
+  height: auto;
+  flex: 0 0 62.5%;
+  max-width: 100%;
+  margin: 2% 0; /* same vertical margins as float layout */
+}
+
+#descripcion{
+  width: 37.5%;
+  flex: 0 0 37.5%;
+  margin: 2% 0; /* match float layout */
+}
+
+
+@media screen and (max-width: 768px){
+  #imgDesc{
+    display: block; 
+  }
+  #imgDesc img, #descripcion{
+    width: 100%;
+    flex: none;
+    float: none;
+  }
+}
+
+#descripcion p{
+  margin: 20px; /* ensure inner padding matches flexible.css */
+}
